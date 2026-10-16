@@ -17,6 +17,6 @@
 //= require jquery
 //= require bootstrap-sprockets
 
-$(function() {
+$(document).on('turbolinks:load', function() {
   $('.my-tooltip').tooltip();
-})
+});
