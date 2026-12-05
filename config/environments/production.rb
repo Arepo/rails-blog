@@ -91,4 +91,5 @@ Rails.application.configure do
   config.hosts << "valenceutilitarianismwebsite-g0vsp1u2.b4a.run"
   config.hosts << "valence-utilitarianism.fly.dev"
   config.hosts << "valence-utilitarianism.com"
+  config.hosts << "www.valence-utilitarianism.com"
 end

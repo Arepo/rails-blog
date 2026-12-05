@@ -1,4 +1,10 @@
 Rails.application.routes.draw do
+  constraints host: 'www.valence-utilitarianism.com' do
+    match '/(*path)', to: redirect(status: 301) { |_params, request|
+      "https://valence-utilitarianism.com#{request.fullpath}"
+    }, via: :all, format: false
+  end
+
   # TODO get friendly IDs
 
   get 'sessions/new'
